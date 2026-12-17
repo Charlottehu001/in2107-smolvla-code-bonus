@@ -2,6 +2,16 @@
 
 IN2107 · Jiajia Hu
 
+## Video demo
+
+The 28-second demo shows two recorded camera views, paired SmolVLA predictions, and the measured CPU timing.
+
+
+https://github.com/user-attachments/assets/d5c765b6-45bd-4540-a4e4-818088dc1cd4
+
+
+Camera footage comes from [LeRobot LIBERO, episode 0](https://huggingface.co/datasets/lerobot/libero/tree/a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4) (Apache-2.0). The footage was annotated and replayed at 2× speed. Action predictions were evaluated offline.
+
 ## Question
 
 How much time can we save by reducing SmolVLA's flow-matching integration from ten steps to five, and how much do its predicted actions change? Both π₀.₅ and GR00T N1 use this type of action generation. SmolVLA gives us a practical way to study it on CPU hardware.
