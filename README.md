@@ -4,10 +4,10 @@ IN2107 · Jiajia Hu
 
 ## Video demo
 
-The 28-second demo shows two recorded camera views, paired SmolVLA predictions, and the measured CPU timing.
+The video replays the LIBERO demonstration, compares action predictions at frame 0, and shows the five paired timing measurements.
 
 
-https://github.com/user-attachments/assets/d5c765b6-45bd-4540-a4e4-818088dc1cd4
+https://github.com/user-attachments/assets/2c0c00da-c590-46d9-9a1c-81073b08d744
 
 
 Camera footage comes from [LeRobot LIBERO, episode 0](https://huggingface.co/datasets/lerobot/libero/tree/a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4) (Apache-2.0). The footage was annotated and replayed at 2× speed. Action predictions were evaluated offline.
